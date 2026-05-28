@@ -59,7 +59,7 @@ function Hero() {
           ))}
         </div>
 
-        {/* Dot indicators */}
+        
         {images.length > 1 && (
           <div className="hero-dots">
             {images.map((_, i) => (

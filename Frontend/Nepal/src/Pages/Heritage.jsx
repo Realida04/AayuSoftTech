@@ -9,7 +9,7 @@ function Heritage() {
 
      
       <div className="page-header">
-        <h1>Heritage Gallery</h1>
+        <h1>Gallery</h1>
         <p>Explore cultural and historical images of Nepal</p>
       </div>
 
