@@ -1,9 +1,11 @@
 import React, { useEffect, useState } from "react";
 import "./Hero.css";
+import Festival from "../Pages/Festival";
 
 function Hero() {
   const [images, setImages] = useState([]);
   const [current, setCurrent] = useState(0);
+  const [show, setShow] = useState(false)
 
   useEffect(() => {
     fetch("https://localhost:7180/api/Images")
@@ -20,9 +22,9 @@ function Hero() {
     return () => clearInterval(interval);
   }, [images]);
 
-  const handleClick = () => {
-    alert("the button is clicked");
-  };
+  // const handleClick = () => {
+  //   alert("the button is clicked");
+  // };
 
   return (
     <div className="hero-container">
@@ -35,7 +37,9 @@ function Hero() {
           Explore Temples, Festivals, Mountains, and Culture of Nepal in a
           beautiful journey.
         </p>
-        <button onClick={handleClick} className="btn">
+        <button 
+        onClick={() => setShow(true)} 
+        className="btn">
           <span>Explore More</span>
         </button>
       </div>
@@ -69,6 +73,13 @@ function Hero() {
           </div>
         )}
       </div>
+      {
+        show &&(
+          <div>
+            <Festival/>
+            </div>
+        )
+      }
     </div>
   );
 }
