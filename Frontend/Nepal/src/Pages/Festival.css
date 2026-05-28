@@ -1,0 +1,118 @@
+PAGE HEADER
+.page-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.page-header h1 {
+  font-size: 40px;
+  color: #021a53;
+  font-weight: 700;
+  margin-top: 10px;
+}
+
+.page-header p {
+  color: #64748b;
+  font-size: 15px;
+}
+
+
+/* MAIN LAYOUT */
+.festival-layout {
+  display: flex;
+  
+justify-content: center;
+  align-items: center;
+}
+
+
+.festival-section {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+  margin-bottom: 40px;
+}
+
+.festival-section h2 {
+  margin-bottom: 20px;
+  color: #0b1939;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+
+.section-header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.section-header button{
+  background-color:#021a53;
+  color:#fff;
+  border:none;
+  padding:10px 20px;
+  border-radius:8px;
+  cursor:pointer;
+}
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+
+  background: rgba(15, 23, 42, 0.6);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  z-index: 1000;
+}
+
+
+
+/* MODAL BOX */
+.modal-content {
+  background: white;
+
+  width: 90%;
+  max-width: 550px;
+
+  padding: 30px;
+  border-radius: 20px;
+
+  position: relative;
+
+  box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+
+  animation: popup 0.3s ease;
+}
+.close-btn {
+  position: absolute;
+  top: 15px;
+  right: 18px;
+
+  border: none;
+  background: transparent;
+
+  font-size: 24px;
+  cursor: pointer;
+
+  color: #334155;
+}
+
+@media (max-width: 900px) {
+  .festival-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .page-header h1 {
+    font-size: 32px;
+  }
+
+  .festival-section,
+  .add-section {
+    padding: 20px;
+  }
+}

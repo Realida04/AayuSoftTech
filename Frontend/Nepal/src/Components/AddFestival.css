@@ -1,0 +1,84 @@
+
+.add-festival-container {
+  max-width: 520px;
+  margin: 40px auto;
+  padding: 25px;
+  background: #ffffff;
+  border-radius: 16px;
+  border: 1px solid rgba(20, 184, 166, 0.2);
+  box-shadow: 0 10px 30px rgba(13, 148, 136, 0.12);
+}
+
+
+.festival-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+
+.festival-form h2 {
+  text-align: center;
+  color: #0f172a;
+  margin-bottom: 5px;
+}
+
+
+.festival-form label {
+  font-weight: 600;
+  color: #0f172a;
+  margin-bottom: 6px;
+  display: block;
+}
+
+
+.festival-form input[type="text"],
+.festival-form textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid #cbd5e1;
+  background: #f8fafc;
+  outline: none;
+  font-size: 14px;
+  transition: all 0.3s ease;
+  resize: none;
+}
+
+
+.festival-form input:focus,
+.festival-form textarea:focus {
+  border-color: #14b8a6;
+  box-shadow: 0 0 0 3px rgba(20, 184, 166, 0.2);
+  background: #ffffff;
+}
+
+.festival-form button {
+  margin-top: 10px;
+  padding: 12px;
+  border: none;
+  border-radius: 50px;
+  background: linear-gradient(135deg, #2563eb, #1e40af);
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 10px 20px rgba(20, 184, 166, 0.25);
+}
+
+
+.festival-form button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 15px 30px rgba(13, 148, 136, 0.35);
+}
+
+.festival-form button:active {
+  transform: scale(0.97);
+}
+@media (max-width: 600px) {
+  .add-festival-container {
+    margin: 20px;
+    padding: 20px;
+  }
+}

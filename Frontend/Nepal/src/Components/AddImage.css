@@ -1,0 +1,89 @@
+.add-image-container {
+  max-width: 520px;
+  margin: 40px auto;
+  padding: 25px;
+  background: #ffffff;
+  border-radius: 16px;
+  border: 1px solid rgba(20, 184, 166, 0.2);
+  box-shadow: 0 10px 30px rgba(13, 148, 136, 0.12);
+}
+
+
+.add-image-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+
+.add-image-form label {
+  font-weight: 600;
+  color: #0f172a;
+  margin-bottom: 6px;
+  display: block;
+}
+
+
+.add-image-form input[type="text"],
+.add-image-form input[type="number"] {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid #cbd5e1;
+  background: #f8fafc;
+  outline: none;
+  transition: all 0.3s ease;
+  font-size: 14px;
+}
+
+.add-image-form input:focus {
+  border-color: #14b8a6;
+  box-shadow: 0 0 0 3px rgba(20, 184, 166, 0.2);
+  background: #ffffff;
+}
+
+.add-image-form input[type="file"] {
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  border: 2px dashed #14b8a6;
+  background: #f0fdfa;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.add-image-form input[type="file"]:hover {
+  background: #e6fffb;
+  border-color: #0d9488;
+}
+
+.add-image-form button {
+  margin-top: 10px;
+  padding: 12px;
+  border: none;
+  border-radius: 50px;
+    background: linear-gradient(135deg, #2563eb, #1e40af);
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 10px 20px rgba(20, 184, 166, 0.25);
+}
+
+.add-image-form button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 15px 30px rgba(13, 148, 136, 0.35);
+}
+
+.add-image-form button:active {
+  transform: scale(0.97);
+}
+
+
+@media (max-width: 600px) {
+  .add-image-container {
+    margin: 20px;
+    padding: 20px;
+  }
+}
